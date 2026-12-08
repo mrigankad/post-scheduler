@@ -1,0 +1,10 @@
+date,time,theme,type,copy,asset,status
+2027-01-04,09:00,Plant floor data,insight,"We are excited to share our new handover module, built on Microsoft Azure.\n\nRead more on the page.",text-only,draft
+2027-01-05,9:00,Plant floor data,insight,"We are excited to share the results of the pilot, with three plants and two shifts.",text-only,draft
+2027-01-05,09:00,Plant floor data,insight,"Downtime is logged as machine trouble even when the real cause is material. Fix the codes first.",text-only,done
+2027-01-02,09:00,Plant floor data,insight,"We are excited to share the next step for shift reporting, which is one page per shift.",text-only,draft
+2027-01-06,09:00,Safety at the edge,insight,"Hiring now.",text-only,draft
+2027-01-07,09:00,Plant floor data,insight,"Alarm floods are a design problem before they are an operator problem — and here is why.\n\nFewer alarms with clear actions do more than a bigger screen.",,draft
+2027-01-13,09:00,Customer proof,insight,"Trust in a number grows when people can see how it was made, and the operators check it every shift.",text-only,draft
+2027-01-13,09:00,Customer proof,insight,"Trust in a number grows when people can see how it was made, and the operators check it every shift.",text-only,draft
+2027-01-12,09:00,Customer proof,insight,"Downtime is often logged as machine trouble when the real cause is a late material delivery in this plant.",text-only,draft
